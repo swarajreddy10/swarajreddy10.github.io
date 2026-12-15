@@ -13,13 +13,13 @@ export default function Hero() {
                 <p className="hero-role">{PROFILE.role}</p>
                 <p className="hero-focus">{PROFILE.focus}</p>
                 <p className="hero-summary">
-                    {PROFILE.positioning} {PROFILE.proof.lead}<strong>{PROFILE.proof.figure}</strong>{PROFILE.proof.tail}
+                    {PROFILE.positioning} {PROFILE.strengths} {PROFILE.proof.lead}<strong>{PROFILE.proof.figure}</strong>{PROFILE.proof.tail}
                 </p>
                 <p className="hero-focus">{PROFILE.location} · {PROFILE.availability}</p>
 
                 <div className="hero-actions" role="group" aria-label="Portfolio actions">
                     <a className="button button-primary" href={RESUME_PATH} download data-goatcounter-click="resume-download">
-                        <Download size={16} aria-hidden="true" /> Download résumé
+                        <Download size={16} aria-hidden="true" /> Download resume
                     </a>
                     <a className="button button-secondary" href="#projects" data-goatcounter-click="view-projects">View projects</a>
                 </div>

@@ -5,12 +5,14 @@ export const PROFILE = {
     fullName: 'Swaraj Chandra Reddy M',
     role: 'Software Engineer',
     location: 'Hyderabad, India',
-    focus: 'Backend · Go · PostgreSQL · AWS',
-    positioning: 'I research before I build and measure before I change.',
+    focus: 'Full-Stack · Applied AI · Go · PostgreSQL · React · AWS',
+    // Also the social image's text, so it stays one sentence.
+    positioning: 'I deliver Go, PostgreSQL, and React applications on AWS from design to deployment at a fast-paced startup.',
+    strengths: 'I resolve performance bottlenecks, build LLM features with validation and evaluation, and work with cross-functional teams, using Claude Code and Codex for AI-assisted development.',
     // The hero's proof line, with its figure emphasised.
-    proof: { lead: 'On SpotMyJob\'s job pipeline, that raised throughput ', figure: '64%', tail: ' with no new infrastructure.' },
-    availability: 'Open to backend, full-stack, platform, and AI engineering roles: remote, hybrid, or on-site.',
-    description: 'Swaraj Reddy, Software Engineer for backend systems in Go, PostgreSQL, and AWS. He researches before he builds and measures before he changes: 64% more throughput on SpotMyJob\'s job pipeline with no new infrastructure.',
+    proof: { lead: 'On SpotMyJob, I increased job-processing throughput by ', figure: '64%', tail: ' with no added infrastructure.' },
+    availability: 'Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site.',
+    description: 'Swaraj Reddy, Software Engineer in full-stack development and applied AI, delivering Go, PostgreSQL, and React applications on AWS from design to deployment.',
 };
 
 export const NAV_LINKS = [
