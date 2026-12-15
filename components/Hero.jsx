@@ -13,7 +13,7 @@ export default function Hero() {
                 <p className="hero-role">{PROFILE.role}</p>
                 <p className="hero-focus">{PROFILE.focus}</p>
                 <p className="hero-summary">
-                    {PROFILE.positioning} {PROFILE.proof.lead}<strong>{PROFILE.proof.figure}</strong>{PROFILE.proof.tail}
+                    {PROFILE.positioning} {PROFILE.strengths} {PROFILE.proof.lead}<strong>{PROFILE.proof.figure}</strong>{PROFILE.proof.tail}
                 </p>
                 <p className="hero-focus">{PROFILE.location} · {PROFILE.availability}</p>
 
