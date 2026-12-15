@@ -52,9 +52,9 @@ export const workData = [
         github: 'https://github.com/swarajreddy10/Resume_Canvas',
         tech: ['Next.js 16', 'TypeScript', 'MongoDB', 'Groq AI', 'Puppeteer'],
         impact: 'Built a full-stack AI resume builder on my own: Next.js 16 and TypeScript on MongoDB, Auth.js with Google OAuth and JWT sessions, 28 API route handlers, and GPT-OSS 120B on Groq for resume review, ATS optimization, keyword analysis, cover letters, and bullet writing.',
-        metrics: ['25 of 50,000 Docs Read', '1 ms vs 30 ms p50', '450+ Automated Tests'],
+        metrics: ['25 of 50,000 Docs Read', '95% Lower List Latency', '450+ Automated Tests'],
         highlights: [
-            'Indexed the dashboard\'s resume list on owner and last update: on 50,000 synthetic resumes it reads only the user\'s 25 at about 1 ms p50 against 30 ms for a full scan, so the list cache that served stale data after edits was removed.',
+            'Indexed the dashboard\'s resume list on owner and last update: on 50,000 synthetic resumes it reads only the user\'s 25, with 95% lower latency than a full scan, so the list cache that served stale data after edits was removed.',
             'Traced build failures that came and went to a Next.js font-loader bug with Google\'s extensionless font links, reproduced them on demand with mocked font responses, and fixed them with the upgrade that carries the fix.',
             'Found the AI features failing silently after Groq retired their model, moved them to GPT-OSS 120B with errors shown instead of canned answers, and chose JSON mode after strict schemas failed 2 of 24 live calls.',
         ],
