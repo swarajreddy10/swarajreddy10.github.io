@@ -8,7 +8,7 @@ This repository contains the source for my engineering portfolio. It presents se
 
 - Professional experience and engineering case studies, led by SpotMyJob and a client healthcare platform
 - Project stories connecting technical constraints, implementation decisions, and measured results
-- Selected technologies, certifications, résumé, and contact channels
+- Selected technologies, certifications, resume, and contact channels
 
 ## Implementation
 
@@ -66,7 +66,7 @@ This checks the site's figures, builds the static site, and publishes `out/` to 
 app/          Page composition, metadata, social images, and global styles
 data/         Every fact on the site: profile, experience, case studies, skills, certifications, links
 components/   Semantic sections that render data/, their interface labels, and interactive controls
-public/       Downloadable résumé (compiled from the career toolkit's master résumé) and GitHub Pages assets
+public/       Downloadable resume (compiled from the career toolkit's master resume) and GitHub Pages assets
 scripts/      The claim check run before a commit and a deploy
 ```
 
