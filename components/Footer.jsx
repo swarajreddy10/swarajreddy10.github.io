@@ -14,7 +14,7 @@ export default function Footer() {
                     </p>
                 </div>
                 <nav className="footer-links" aria-label="Footer navigation">
-                    <a href={RESUME_PATH} download data-goatcounter-click="resume-download">Résumé</a>
+                    <a href={RESUME_PATH} download data-goatcounter-click="resume-download">Resume</a>
                     {PROFILE_LINKS.map(link => (
                         <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
                     ))}
