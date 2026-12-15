@@ -13,7 +13,7 @@ export const workData = [
             { value: '88%', label: 'fewer requests per job-board sweep' },
         ],
         highlights: [
-            'Resized a slow stage on measured database load instead of an assumed CPU count, raising its throughput 64% as peak database CPU fell from 99.7% to 65%.',
+            'Showed from CloudWatch metrics that a slow stage was waiting on database round trips, not CPU, and raised its worker concurrency for 64% more throughput on the same infrastructure.',
             'Moved the vector index to half precision, then dropped the full-precision index every write still maintained: feed ingestion became 17x faster on QA, from about 238 to 13.7 seconds per page.',
             'Measured that a job-board API\'s list endpoint returns data its vendor documents only per item, compared the two field by field, and dropped the per-item calls: 88% fewer requests per sweep, with the per-item path kept as an automatic fallback.',
         ],
@@ -53,16 +53,15 @@ export const workData = [
         github: 'https://github.com/swarajreddy10/Resume_Canvas',
         tech: ['Next.js 16', 'TypeScript', 'MongoDB', 'Groq AI', 'Puppeteer'],
         impact: 'Built a full-stack AI resume builder on my own: Next.js 16 and TypeScript on MongoDB, Auth.js with Google OAuth and JWT sessions, 28 API route handlers, and GPT-OSS 120B on Groq for resume review, ATS optimization, keyword analysis, cover letters, and bullet writing.',
-        metrics: ['25 of 50,000 Docs Read', '1 ms vs 30 ms p50', '92 to 6 Advisories'],
+        metrics: ['25 of 50,000 Docs Read', '1 ms vs 30 ms p50', '450+ Automated Tests'],
         highlights: [
             'Indexed the dashboard\'s resume list on owner and last update: on 50,000 synthetic resumes it reads only the user\'s 25 at about 1 ms p50 against 30 ms for a full scan, so the list cache that served stale data after edits was removed.',
             'Traced build failures that came and went to a Next.js font-loader bug with Google\'s extensionless font links, reproduced them on demand with mocked font responses, and fixed them with the upgrade that carries the fix.',
-            'Cut dependency advisories from 92 to 6, none critical, by upgrading Next.js, Auth.js, Mongoose, and transitive packages after reading their release notes, with a test proving the sign-in check fails closed.',
             'Found the AI features failing silently after Groq retired their model, moved them to GPT-OSS 120B with errors shown instead of canned answers, and chose JSON mode after strict schemas failed 2 of 24 live calls.',
         ],
         details: [
             'Every AI route requires sign-in, strips markup and script patterns from its input, and is limited to 50 requests an hour per user.',
-            'CI runs type-check, lint, 138 unit tests, 142 integration tests against MongoDB, a production build, and 15 Playwright end-to-end tests on every change.',
+            'CI runs type-check, lint, a production build, and 450+ automated tests on every change: unit tests, integration tests against MongoDB, and Playwright end-to-end tests.',
             'Replaced copy-pasted template markup with shared components under snapshot tests recorded first, taking SonarCloud\'s duplicated new code from 5.07% to 0%.',
             'Shipped 5 templates with live preview, Puppeteer PDF export, Zod-validated forms, and public sharing through custom slugs.',
         ],

@@ -6,13 +6,15 @@ export const PROFILE = {
     role: 'Software Engineer',
     location: 'Hyderabad, India',
     focus: 'Full-Stack · Applied AI · Go · PostgreSQL · React · AWS',
-    // Also the social image's text, so it stays one sentence.
-    positioning: 'I deliver Go, PostgreSQL, and React applications on AWS from design to deployment at a fast-paced startup.',
-    strengths: 'I resolve performance bottlenecks, build LLM features with validation and evaluation, and work with cross-functional teams, using Claude Code and Codex for AI-assisted development.',
-    // The hero's proof line, with its figure emphasised.
-    proof: { lead: 'On SpotMyJob, I increased job-processing throughput by ', figure: '64%', tail: ' with no added infrastructure.' },
+    // The one idea the site argues for: the hero's headline and the social image's text.
+    positioning: 'I build software people can rely on.',
+    // The hero's paragraphs. No employer, tool, year or figure: those belong in the sections below.
+    introduction: [
+        'I\'m a full-stack engineer working across backend systems, web products, and applied AI. I start with what people need, let evidence guide my decisions, and own my work from design to operation.',
+        'I use AI in the products I build and in how I build them, and I take responsibility for what it produces. I enjoy learning unfamiliar systems, explaining complex ideas simply, and working with cross-functional teams that challenge my thinking.',
+    ],
     availability: 'Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site.',
-    description: 'Swaraj Reddy, Software Engineer in full-stack development and applied AI, delivering Go, PostgreSQL, and React applications on AWS from design to deployment.',
+    description: 'Swaraj Reddy is a full-stack software engineer who builds software people can rely on, across backend systems, web products, and applied AI.',
 };
 
 export const NAV_LINKS = [

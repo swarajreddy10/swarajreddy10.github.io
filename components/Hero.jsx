@@ -12,9 +12,8 @@ export default function Hero() {
                 <h1 id="hero-title">{PROFILE.name}</h1>
                 <p className="hero-role">{PROFILE.role}</p>
                 <p className="hero-focus">{PROFILE.focus}</p>
-                <p className="hero-summary">
-                    {PROFILE.positioning} {PROFILE.strengths} {PROFILE.proof.lead}<strong>{PROFILE.proof.figure}</strong>{PROFILE.proof.tail}
-                </p>
+                <p className="hero-statement">{PROFILE.positioning}</p>
+                {PROFILE.introduction.map(paragraph => <p key={paragraph} className="hero-summary">{paragraph}</p>)}
                 <p className="hero-focus">{PROFILE.location} · {PROFILE.availability}</p>
 
                 <div className="hero-actions" role="group" aria-label="Portfolio actions">
