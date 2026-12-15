@@ -14,13 +14,12 @@ export const workData = [
         ],
         highlights: [
             'Showed from CloudWatch metrics that a slow stage was waiting on database round trips, not CPU, and raised its worker concurrency for 64% more throughput on the same infrastructure.',
-            'Moved the vector index to half precision, then dropped the full-precision index every write still maintained: feed ingestion became faster on QA.',
+            'Moved the HNSW vector index to half precision, which made it 66% smaller on the same data so it fits in memory, with recall@10 almost unchanged (98.2% versus 98.3%), then dropped the full-precision index every write still maintained.',
             'Measured that a job-board API\'s list endpoint returns data its vendor documents only per item, compared the two field by field, and dropped the per-item calls: 88% fewer requests per sweep, with the per-item path kept as an automatic fallback.',
         ],
         details: [
             'Revalidated every board with its stored ETag, so 83% to 88% of board reads, depending on the job-board family, came back 304 Not Modified over two weeks of QA runs.',
             'Cut reads about 40% on a job-board family that issues no ETags by reading every board that serves a job each run and reading empty ones less often, which also removed a third-party feed dependency.',
-            'The half-precision HNSW expression index fit in memory where the full-precision one did not, at 98.2% recall@10 versus 98.3%.',
             'Loaded postal-reference data in 2 min 34 s with PostgreSQL COPY and set-based deduplication, versus 30.2 min projected for batched ORM inserts.',
             'Rewrote the feed cleanup as a hash anti-join after measuring a latent 175-second generic-plan path; it ran in 162 ms under the same forced plan.',
             'Shipped React features with their Fastify APIs: "Did you mean" search that never auto-applies, draft-then-apply filters, and onboarding gated on the answers a match needs.',
