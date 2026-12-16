@@ -256,7 +256,6 @@ section + section {
     font-family: var(--font-display);
     font-size: clamp(26px, 2.8vw, 36px);
     line-height: 1.25;
-    text-wrap: balance;
 }
 
 .hero-summary {

@@ -7,7 +7,7 @@ export const PROFILE = {
     location: 'Hyderabad, India',
     stack: 'Go · TypeScript · Python · React · PostgreSQL · AWS',
     // The one idea the site argues for: the hero's headline and the social image's text.
-    positioning: 'I\'m the engineer who finds out why.',
+    positioning: 'Curious enough to start something new, careful enough to finish it.',
     // The hero's paragraphs. No employer, year or figure: those belong in the sections below.
     introduction: [
         'I work across backend systems, web products, and applied AI. I start with what people need, let evidence guide my decisions, and own my work from design to operation.',
@@ -16,7 +16,7 @@ export const PROFILE = {
     // The hero's short line; the contact section gives the full one.
     openTo: 'Open to full-stack, backend, and AI roles',
     availability: 'Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site.',
-    description: 'Swaraj Reddy is the engineer who finds out why: a full-stack software engineer working across backend systems, web products, and applied AI.',
+    description: 'Swaraj Reddy is a full-stack software engineer, curious enough to start something new and careful enough to finish it, across backend systems, web products, and applied AI.',
 };
 
 export const NAV_LINKS = [
