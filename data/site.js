@@ -5,7 +5,7 @@ export const PROFILE = {
     fullName: 'Swaraj Chandra Reddy M',
     role: 'Software Engineer',
     location: 'Hyderabad, India',
-    stack: 'Go · TypeScript · React · PostgreSQL · AWS',
+    stack: 'Go · TypeScript · Python · React · PostgreSQL · AWS',
     // The one idea the site argues for: the hero's headline and the social image's text.
     positioning: 'I build software people can rely on.',
     // The hero's paragraphs. No employer, year or figure: those belong in the sections below.
