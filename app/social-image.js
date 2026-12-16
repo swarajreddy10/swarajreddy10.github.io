@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { PROFILE } from '../data/site';
 
 // Commas rather than the visible middle dots, which some screen readers read aloud.
-export const socialImageAlt = `${PROFILE.name}, ${PROFILE.role}: ${PROFILE.stack.replaceAll(' · ', ', ')}. ${PROFILE.positioning}`;
+export const socialImageAlt = `${PROFILE.name}, ${PROFILE.role}. ${PROFILE.positioning} ${PROFILE.stack.replaceAll(' · ', ', ')}`;
 export const socialImageSize = { width: 1200, height: 630 };
 
 export function createSocialImage() {
@@ -25,10 +25,8 @@ export function createSocialImage() {
                 <div style={{ marginTop: 24, color: '#6B6010', fontSize: 30, letterSpacing: '0.08em' }}>
                     {PROFILE.role.toUpperCase()}
                 </div>
-                <div style={{ marginTop: 34, maxWidth: 920, color: '#7A4A2A', fontSize: 30, lineHeight: 1.4 }}>
-                    {/* One string: next/og (Satori) needs display: flex for more than one child node. */}
-                    {`${PROFILE.stack}. ${PROFILE.positioning}`}
-                </div>
+                <div style={{ marginTop: 34, color: '#550003', fontSize: 31, lineHeight: 1.4 }}>{PROFILE.positioning}</div>
+                <div style={{ marginTop: 14, color: '#7A4A2A', fontSize: 28, lineHeight: 1.4 }}>{PROFILE.stack}</div>
             </div>
         ),
         socialImageSize,

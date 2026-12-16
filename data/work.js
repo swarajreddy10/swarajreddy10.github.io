@@ -3,7 +3,7 @@ export const workData = [
     {
         title: 'SpotMyJob',
         featured: true,
-        tagline: 'Job Intelligence & Matching Platform',
+        tagline: 'Job Search That Matches People to Openings',
         description: 'Backend / Full Stack / Data',
         tech: ['Go', 'PostgreSQL', 'AWS', 'React', 'TypeScript', 'pgvector', 'Terraform'],
         impact: 'Started and own the two Go microservices of a three-stage job-data pipeline (discovery, processing, search), each with its own database and versioned contracts, and contributed core search, matching, and React features to the job-search service.',
@@ -28,7 +28,7 @@ export const workData = [
     },
     {
         title: 'Clinical Document AI',
-        tagline: 'Client Project, Healthcare Document Intelligence',
+        tagline: 'Turns Lab Reports into Structured Data, for a Healthcare Client',
         description: 'Backend / Healthcare AI',
         tech: ['Go', 'Step Functions', 'Gemini', 'Vertex AI', 'Azure OpenAI', 'Amazon Bedrock', 'PostgreSQL', 'Terraform'],
         impact: 'April to June 2026: for a client\'s healthcare platform, built the document-ingestion service and a clinical document intelligence service, which scanned and validated healthcare files, extracted structured fields with recorded model provenance, and flagged uncertain documents for human review, validated in a development environment.',
