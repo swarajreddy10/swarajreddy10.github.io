@@ -28,10 +28,9 @@ export const EXPERIENCE = {
                     startLabel: 'Jun 2025',
                     endLabel: 'Sep 2025',
                     highlights: [
-                        'Built the DexaMinds website support bot on Botpress, with its knowledge base and workflows. It routes visitor requests and job applications, with resumes, to the right team\'s inbox through a secured email API on Azure Communication Services.',
-                        'Built a Python prototype that turns brand-analysis data into PDF reports with 3 generated charts.',
-                        'Developed 4 page types for the company website in Next.js.',
-                        'Automated a daily build that combines 25 engineering documents from 3 repositories into one site.',
+                        'Built and launched the DexaMinds website\'s support chatbot on Botpress, with its knowledge base and workflows. It routes visitor requests and job applications, with resumes, to the right team\'s inbox through a secured email API on Azure Communication Services.',
+                        'Prototyped automated brand-analysis PDF reports in Python, with 3 generated charts; the prototype became the starting point for the team\'s Node.js report API.',
+                        'Wrote most of the engineering documentation across 3 repositories and automated a daily GitHub Actions build that combines its 25 documents into one site.',
                     ],
                 },
             ],
