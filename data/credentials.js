@@ -20,7 +20,7 @@ export const CERTIFICATIONS = [
     {
         name: 'IBM Full Stack Software Developer',
         issuer: 'IBM / Coursera',
-        category: 'Full Stack',
+        category: 'Full-Stack',
         date: 'Jan 2025',
         href: 'https://www.credly.com/badges/e83c9a88-fb50-4984-a905-68217cc76d9f/public_url',
     },
