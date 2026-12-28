@@ -52,7 +52,7 @@ export const workData = [
         github: 'https://github.com/swarajreddy10/Resume_Canvas',
         tech: ['Next.js 16', 'TypeScript', 'MongoDB', 'Groq', 'Puppeteer'],
         impact: 'Built a full-stack AI resume builder on my own. It writes, reviews, and tailors resumes and cover letters. Its code drops any AI-written bullet that adds a figure the user did not give.',
-        metrics: ['25 of 50,000 Docs Read', '95% Lower List Latency', '450+ Automated Tests'],
+        metrics: ['25 Resumes Read, Not 50,000', '95% Lower List Latency', '450+ Automated Tests'],
         highlights: [
             'Indexed the dashboard\'s resume list on owner and last update: on 50,000 synthetic resumes it reads only the user\'s 25, with 95% lower latency than a full scan, so the list cache that served stale data after edits was removed.',
             'Traced build failures that came and went to a Next.js font-loader bug with Google\'s extensionless font links, reproduced them on demand with mocked font responses, and fixed them with the upgrade that carries the fix.',

@@ -19,7 +19,7 @@ export const EXPERIENCE = {
                         'Before writing any code, researched where SpotMyJob could get jobs and with what rights; that research set its sourcing path. Later cut a job-board integration\'s requests by 88% by proving that its list endpoint already returned the data being fetched job by job.',
                         'Shipped onboarding that asks job seekers only for what their match score still needs, along with search filters, keyword search with suggestions, and a location picker, in React and TypeScript.',
                         'Built 2 Go microservices for a DexaMinds client\'s healthcare platform (Apr to Jun 2026) that turn lab reports into structured data on AWS Step Functions. Interchangeable LLM providers sit behind one validation gate that sends uncertain results to human review. In development, a multipage lab report went from a scanned file to a structured result in 62 seconds.',
-                        'Set up Claude Code in both Go repositories so that it cannot commit until quick checks pass and must ask before changing cloud resources. AI output is checked against tests, benchmarks, and labeled examples.',
+                        'With AI agents committing code in both Go repositories, replaced duplicated agent rules with one instruction file and hooks that enforce it. Claude Code now cannot commit until quick checks pass, and must ask before changing cloud resources.',
                     ],
                 },
                 {
