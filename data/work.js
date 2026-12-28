@@ -14,14 +14,14 @@ export const workData = [
         ],
         highlights: [
             'Showed from CloudWatch metrics that a slow stage was waiting on database round trips, not CPU, and raised its worker concurrency for 64% more throughput on the same infrastructure.',
-            'Moved the HNSW vector index to half precision, which made it 66% smaller on the same data so it fits in memory, with recall@10 almost unchanged (98.2% versus 98.3%), then dropped the full-precision index every write still maintained.',
+            'The HNSW vector index was about 2.5 times the database cache. Moved it to half precision: 66% smaller on the same data, so it fits in memory, with recall@10 almost unchanged (98.2% versus 98.3%). Then dropped the full-precision index every write still maintained.',
             'Measured that a job-board API\'s list endpoint returns data its vendor documents only per item, compared the two field by field, and dropped the per-item calls: 88% fewer requests per sweep, with the per-item path kept as an automatic fallback.',
         ],
         details: [
             'Revalidated every board with its stored ETag, so 83% to 88% of board reads, depending on the job-board family, came back 304 Not Modified over 2 weeks of QA runs.',
             'Cut reads about 40% on a job-board family that issues no ETags by reading every board that serves a job each run and reading empty ones less often, which also removed a third-party feed dependency.',
             'Loaded postal-reference data in 2 minutes 34 seconds with PostgreSQL COPY and set-based deduplication, versus 30.2 minutes projected for batched ORM inserts.',
-            'Rewrote the feed cleanup as a hash anti-join after measuring a latent 175-second generic-plan path; it ran in 162 ms under the same forced plan.',
+            'Rewrote the feed cleanup as a hash anti-join after measuring a latent 175-second generic-plan path; it ran in 162 milliseconds under the same forced plan.',
             'Shipped React features with their Fastify APIs: "Did you mean" search that never auto-applies, draft-then-apply filters, and onboarding gated on the answers a match needs.',
             'Hardened the discovery service\'s outbound fetching against SSRF and DNS rebinding, including NAT64 addresses, and pinned the Go services\' GitHub Actions references to commit SHAs with a CI guard.',
         ],
@@ -40,7 +40,7 @@ export const workData = [
         details: [
             'Before the first Go commit, compared LLM providers on the same documents, replaced an OCR-then-LLM design with a single extraction call, and chose the AWS event, workflow, and runtime design against official documentation.',
             'Direct-to-S3 uploads, malware-scanned in quarantine and promoted only when clean.',
-            'Orchestrated extraction as a Step Functions workflow over page chunks: a multipage lab report went from a scanned file to a structured result in 62 seconds with a 0.2-second handoff between services, and the extraction workflow\'s p50 was 10.6 seconds over 9 development runs.',
+            'Orchestrated extraction as a Step Functions workflow over page chunks. A multipage lab report went from a scanned file to a structured result in 62 seconds, with a 0.2-second handoff between services. The extraction workflow\'s median was 10.6 seconds over 9 development runs.',
             'Kept both services independently deployable through versioned events, idempotent requests, an event outbox in the extraction service, SQS dead-letter queues, and stale-job reconcilers.',
         ],
     },

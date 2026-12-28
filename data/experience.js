@@ -16,10 +16,10 @@ export const EXPERIENCE = {
                     endLabel: 'Present',
                     highlights: [
                         'Started and own the 2 greenfield Go microservices behind SpotMyJob\'s job-data pipeline (source discovery and job processing) that feed its job-search service. Showed from CloudWatch metrics that a transform stage was waiting on database round trips, not CPU, and raised its concurrency for 64% more throughput on the same infrastructure.',
-                        'Before writing any code, researched where SpotMyJob could get jobs and with what rights; that research set its sourcing path. Later cut a job-board integration\'s requests by 88% by proving that its list endpoint already returned the data being fetched job by job.',
-                        'Shipped onboarding that asks job seekers only for what their match score still needs, along with search filters, keyword search with suggestions, and a location picker, in React and TypeScript.',
+                        'Before any code existed, wrote the job-sourcing proposal SpotMyJob now follows: where to get jobs, and with what rights. Later cut a job-board integration\'s requests by 88% by proving that its list endpoint already returned the data being fetched job by job.',
+                        'Shipped React and TypeScript onboarding that asks job seekers only for what their match score still needs, so returning seekers never repeat it. Also built search filters, keyword search with suggestions, and a location picker.',
                         'Built 2 Go microservices for a DexaMinds client\'s healthcare platform (Apr to Jun 2026) that turn lab reports into structured data on AWS Step Functions. Interchangeable LLM providers sit behind one validation gate that sends uncertain results to human review. In development, a multipage lab report went from a scanned file to a structured result in 62 seconds.',
-                        'With AI agents committing code in both Go repositories, replaced duplicated agent rules with one instruction file and hooks that enforce it. Claude Code now cannot commit until quick checks pass, and must ask before changing cloud resources.',
+                        'Replaced a capped matching pool with one SQL match score that ranks every eligible job. On a local copy of QA data, median latency fell from 728 milliseconds to 68 milliseconds.',
                     ],
                 },
                 {
