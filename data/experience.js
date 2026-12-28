@@ -11,7 +11,7 @@ export const EXPERIENCE = {
         endLabel: 'Present',
     },
     highlights: [
-        'Started and own the 2 Go microservices behind SpotMyJob\'s job-data pipeline (source discovery and job processing) that feed its job-search service. Showed from CloudWatch metrics that a transform stage was waiting on database round trips, not CPU, and raised its concurrency for 64% more throughput on the same infrastructure.',
+        'Started and own the 2 greenfield Go microservices behind SpotMyJob\'s job-data pipeline (source discovery and job processing) that feed its job-search service. Showed from CloudWatch metrics that a transform stage was waiting on database round trips, not CPU, and raised its concurrency for 64% more throughput on the same infrastructure.',
         'Before writing any code, researched where SpotMyJob could get jobs and with what rights; that research set its sourcing path. Later cut a job-board integration\'s requests by 88% by proving that its list endpoint already returned the data being fetched job by job.',
         'Shipped onboarding that asks job seekers only for what their match score still needs, along with search filters, keyword search with suggestions, and a location picker, in React and TypeScript.',
         'Built 2 Go microservices for a client\'s healthcare platform (April to June 2026) that turn lab reports into structured data on AWS Step Functions. Interchangeable LLM providers sit behind one validation gate that sends uncertain results to human review. In development, a multipage lab report went from a scanned file to a structured result in 62 seconds.',
