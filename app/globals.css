@@ -11,6 +11,12 @@
     --shadow: rgba(85, 0, 3, 0.10);
     --font-display: var(--font-dm-serif), Georgia, serif;
     --font-body: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    /* The page's edge gap: 24px on phones, growing to 48px; above GOV.UK's 15 to 20px small-screen spacing. */
+    --gutter: clamp(24px, 5vw, 48px);
+    /* One inside padding for every card. */
+    --card-pad: clamp(24px, 3.2vw, 40px);
+    /* Body text line length: within Practical Typography's 45 to 90 characters and GOV.UK's 75. */
+    --measure: 72ch;
 }
 
 * {
@@ -100,7 +106,7 @@ textarea:focus-visible {
     min-height: 64px;
     max-width: 1120px;
     margin: 0 auto;
-    padding: 0 24px;
+    padding: 0 var(--gutter);
     align-items: center;
     justify-content: space-between;
 }
@@ -189,7 +195,7 @@ textarea:focus-visible {
 
 .mobile-nav {
     display: none;
-    padding: 8px 24px 18px;
+    padding: 8px var(--gutter) 18px;
     border-top: 1px solid var(--border);
     background: var(--base);
 }
@@ -217,7 +223,7 @@ section + section {
 .hero-section {
     display: grid;
     min-height: min(100svh, 820px);
-    padding: 96px 24px 48px;
+    padding: 96px var(--gutter) 48px;
     place-items: center;
 }
 
@@ -395,7 +401,14 @@ section + section {
 }
 
 .content-section {
-    padding: clamp(72px, 8vw, 112px) 24px;
+    padding: clamp(72px, 8vw, 112px) var(--gutter);
+}
+
+/* Body text keeps a readable line length even inside a wide card. */
+.experience-highlights li,
+.project-bullets li,
+.project-impact {
+    max-width: var(--measure);
 }
 
 .section-shell {
@@ -436,7 +449,7 @@ section + section {
 }
 
 .experience-card {
-    padding: clamp(24px, 4vw, 42px);
+    padding: var(--card-pad);
     border-radius: 18px;
 }
 
@@ -551,7 +564,7 @@ section + section {
 }
 
 .project-featured {
-    padding: 34px;
+    padding: var(--card-pad);
 }
 
 .project-featured-body {
@@ -659,7 +672,7 @@ section + section {
 .project-card {
     display: flex;
     min-width: 0;
-    padding: 26px;
+    padding: var(--card-pad);
     flex-direction: column;
     border-radius: 18px;
 }
@@ -835,7 +848,7 @@ section + section {
     position: relative;
     display: flex;
     min-height: 210px;
-    padding: 24px;
+    padding: var(--card-pad);
     flex-direction: column;
     border-radius: 18px;
     color: inherit;
@@ -1042,7 +1055,7 @@ section + section {
     width: min(1100px, 100%);
     min-height: 88px;
     margin: 0 auto;
-    padding: 18px 24px;
+    padding: 18px var(--gutter);
     align-items: center;
     justify-content: space-between;
     gap: 20px;
@@ -1099,12 +1112,6 @@ section + section {
     color: var(--accent);
 }
 
-@media (max-width: 1024px) {
-    .project-featured {
-        padding: 28px;
-    }
-}
-
 @media (max-width: 800px) {
     .desktop-nav {
         display: none;
@@ -1127,16 +1134,13 @@ section + section {
 
 @media (max-width: 700px) {
     .content-section {
-        padding: 64px 24px;
+        padding-top: 64px;
+        padding-bottom: 64px;
     }
 
     .project-grid,
     .skills-grid {
         grid-template-columns: 1fr;
-    }
-
-    .project-featured {
-        padding: 24px;
     }
 
     .hero-section {
@@ -1169,15 +1173,6 @@ section + section {
 }
 
 @media (max-width: 520px) {
-    .nav-shell,
-    .mobile-nav,
-    .content-section,
-    .hero-section,
-    .footer-shell {
-        padding-right: 20px;
-        padding-left: 20px;
-    }
-
     .contact-fields {
         grid-template-columns: 1fr;
     }
@@ -1211,6 +1206,57 @@ section + section {
 
     .footer-links {
         justify-content: flex-start;
+    }
+}
+
+/* Wide cards split into two columns, so body text keeps its line length without leaving the card half empty. */
+@media (min-width: 960px) {
+    .experience-card {
+        display: grid;
+        grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
+        column-gap: 48px;
+    }
+
+    .experience-card-header {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .experience-period {
+        text-align: left;
+    }
+
+    .experience-highlights {
+        margin: 0;
+        padding: 0 0 0 48px;
+        border-top: 0;
+        border-left: 1px solid var(--border);
+    }
+
+    .project-featured {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        column-gap: 48px;
+    }
+
+    .project-featured-body {
+        margin-top: 0;
+    }
+
+    .project-featured .stat-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .project-featured .stat-tile {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 14px;
+    }
+
+    .project-featured .stat-value {
+        min-width: 3.2ch;
     }
 }
 
