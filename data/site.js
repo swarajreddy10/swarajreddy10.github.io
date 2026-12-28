@@ -14,7 +14,7 @@ export const PROFILE = {
         'I use AI in the products I build and in how I build them, and I take responsibility for what it produces. I enjoy learning unfamiliar systems, explaining complex ideas simply, and working with cross-functional teams that challenge my thinking.',
     ],
     // The hero's short line; the contact section gives the full one.
-    openTo: 'Open to full-stack, backend, and AI roles',
+    openTo: 'Open to full-stack, backend, platform, and AI roles',
     availability: 'Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site.',
     description: 'Swaraj Chandra Reddy Mamidi is a full-stack software engineer, curious enough to start something new and careful enough to finish it, across backend systems, web products, and applied AI.',
 };
