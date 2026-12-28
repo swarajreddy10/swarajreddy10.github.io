@@ -1182,6 +1182,7 @@ section + section {
     }
 
     .stat-value {
+        flex: none;
         min-width: 3.2ch;
         font-size: 32px;
     }
@@ -1233,7 +1234,10 @@ section + section {
         gap: 14px;
     }
 
+    /* flex: none, because an explicit min-width replaces flexbox's content minimum, so a long label
+       would otherwise shrink the number under its own text and close the gap. */
     .project-featured .stat-value {
+        flex: none;
         min-width: 3.2ch;
     }
 }

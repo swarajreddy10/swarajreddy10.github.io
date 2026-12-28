@@ -16,7 +16,7 @@ export const PROFILE = {
     // The hero's short line; the contact section gives the full one.
     openTo: 'Open to full-stack, backend, platform, and AI engineering roles',
     availability: 'Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site.',
-    description: 'Swaraj Chandra Reddy Mamidi is a full-stack software engineer, curious enough to start something new and careful enough to finish it, across backend systems, web products, and applied AI.',
+    description: 'Swaraj Chandra Reddy Mamidi is a full-stack software engineer across backend systems, web products, and applied AI. Curious enough to start something new, careful enough to finish it.',
 };
 
 export const NAV_LINKS = [
