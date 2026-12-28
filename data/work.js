@@ -28,10 +28,10 @@ export const workData = [
     },
     {
         title: 'Clinical Document AI',
-        tagline: 'Turns Lab Reports into Structured Data, for a Healthcare Client',
+        tagline: 'Turns Lab Reports into Structured Data',
         description: 'Backend / Healthcare AI',
         tech: ['Go', 'Step Functions', 'Gemini', 'Vertex AI', 'Azure OpenAI', 'Amazon Bedrock', 'PostgreSQL', 'Terraform'],
-        impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds client\'s healthcare platform. They turn uploaded lab reports into structured data and send uncertain results to a person for review. Both ran in a development environment.',
+        impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds healthcare platform. They turn uploaded lab reports into structured data and send uncertain results to a person for review. Both ran in a development environment.',
         metrics: ['62 s Scanned File to Result', '10.6 s p50 Extraction', '0.2 s Service Handoff'],
         highlights: [
             'Built Gemini API, Vertex AI, Azure OpenAI, and Amazon Bedrock adapters behind one provider-neutral extraction gate that checked structure, schema, and a confidence bar before accepting a document.',
