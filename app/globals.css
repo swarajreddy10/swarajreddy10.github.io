@@ -221,8 +221,27 @@ section + section {
     place-items: center;
 }
 
+.hero-layout {
+    display: grid;
+    width: min(1100px, 100%);
+    grid-template-columns: minmax(0, 720px) clamp(220px, 26vw, 300px);
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
 .hero-content {
-    width: min(720px, 100%);
+    min-width: 0;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.hero-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    grid-column: 2;
+    grid-row: 1;
 }
 
 .hero-role,
@@ -1121,6 +1140,20 @@ section + section {
     .hero-section {
         min-height: auto;
         padding-top: 88px;
+    }
+
+    .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .hero-photo {
+        width: 96px;
+        grid-column: 1;
+    }
+
+    .hero-content {
+        grid-row: 2;
     }
 
     .hero-content h1 {

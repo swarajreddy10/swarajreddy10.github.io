@@ -54,5 +54,14 @@ export const SOCIAL_LINKS = [
 
 export const RESUME_PATH = '/Swarajreddy_Software_Engineer.pdf';
 
+// Built by warehouse/portfolio/hero-photo/make_hero_photo.py from the original studio portrait.
+export const HERO_PHOTO = {
+    src: '/images/swaraj-reddy-640.webp',
+    srcSet: '/images/swaraj-reddy-320.webp 320w, /images/swaraj-reddy-640.webp 640w, /images/swaraj-reddy-960.webp 960w',
+    width: 640,
+    height: 702,
+    alt: 'Portrait of Swaraj Reddy',
+};
+
 // GoatCounter site code (the MYCODE in https://MYCODE.goatcounter.com). Null renders no counter.
 export const GOATCOUNTER_CODE = 'swarajreddy';
