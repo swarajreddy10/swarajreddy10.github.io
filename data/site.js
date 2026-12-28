@@ -59,7 +59,7 @@ export const HERO_PHOTO = {
     src: '/images/swaraj-reddy-640.webp',
     srcSet: '/images/swaraj-reddy-320.webp 320w, /images/swaraj-reddy-640.webp 640w, /images/swaraj-reddy-960.webp 960w',
     width: 640,
-    height: 702,
+    height: 701,
     alt: 'Portrait of Swaraj Reddy',
 };
 
