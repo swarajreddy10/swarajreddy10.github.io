@@ -9,16 +9,16 @@ export const workData = [
         impact: 'Started and own the 2 Go microservices that find and process SpotMyJob\'s jobs. Also build search, matching, and React features in its job-search service.',
         stats: [
             { value: '64%', label: 'more jobs processed in the same time, no new infrastructure' },
-            { value: '66%', label: 'smaller semantic search index, search quality almost unchanged' },
+            { value: '66%', label: 'smaller semantic search index, search quality held' },
             { value: '88%', label: 'fewer API requests to collect a job board\'s jobs' },
         ],
         highlights: [
             'Increased job-processing throughput by 64% on the same infrastructure. CloudWatch showed a slow stage waiting on the database, not CPU, so raised its worker concurrency to what the database could handle.',
-            'Made the semantic search index 66% smaller by storing it at half precision. It now fits in the database\'s memory cache instead of being about 2.5 times its size. Search quality is almost unchanged (recall 98.2% versus 98.3%).',
+            'Made the semantic search index 66% smaller by storing it at half precision. It now fits in the database\'s memory cache instead of being about 2.5 times its size. Search quality held at 98.2% recall, against 98.3% before.',
             'Cut the API requests needed to collect a job board\'s jobs by 88%. The vendor documents some fields only per job, but its list request already returned them. After a field-by-field check, dropped the per-job calls and kept them as an automatic fallback.',
         ],
         details: [
-            'Ranked every eligible job with one SQL match score instead of a shortlist. Median time fell from 728 to 68 milliseconds on a local copy of QA data.',
+            'Ranked every eligible job with one SQL match score instead of a shortlist. Median time fell from 728 to 68 milliseconds in a QA-data benchmark.',
             'Dropped the full-precision HNSW index that every write still maintained, once the half-precision index replaced it.',
             'Over 2 weeks of QA runs, 83% to 88% of job-board reads came back unchanged, because every read sends the board\'s stored ETag.',
             'Cut reads by about 40% on a job-board family that issues no ETags, by reading boards with no open jobs less often. This also removed a third-party feed dependency.',
@@ -33,7 +33,7 @@ export const workData = [
         tagline: 'Turns Lab Reports into Structured Data',
         description: 'Backend / Healthcare AI',
         tech: ['Go', 'Step Functions', 'Gemini', 'Vertex AI', 'Azure OpenAI', 'Amazon Bedrock', 'PostgreSQL', 'Terraform'],
-        impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds healthcare platform. They turned uploaded lab reports into structured data and sent uncertain results to a person for review. Both ran in a development environment.',
+        impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds healthcare platform. They turned uploaded lab reports into structured data and sent uncertain results to human-in-the-loop (HITL) review. The timings below are from development runs.',
         metrics: ['62 s Scanned File to Result', '10.6 s Median AI Extraction', '0.2 s Handoff Between Services'],
         highlights: [
             'Made the AI provider swappable across Gemini API, Vertex AI, Azure OpenAI, and Amazon Bedrock. One shared check of structure, schema, and confidence decided whether a document was accepted.',
