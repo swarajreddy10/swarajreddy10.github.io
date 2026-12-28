@@ -453,11 +453,16 @@ section + section {
     border-radius: 18px;
 }
 
+.experience-list {
+    display: grid;
+    gap: 18px;
+}
+
 .experience-card-header {
     display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    justify-content: space-between;
-    gap: 24px;
+    gap: 8px;
 }
 
 .experience-card h3 {
@@ -468,11 +473,25 @@ section + section {
     font-weight: 400;
 }
 
-.experience-company {
-    margin: 5px 0 0;
-    color: var(--accent);
-    font-size: 13px;
-    font-weight: 700;
+.experience-roles {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.experience-role + .experience-role {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.experience-role h4 {
+    margin: 0;
+    color: var(--foreground);
+    font-family: var(--font-display);
+    font-size: 21px;
+    font-style: italic;
+    font-weight: 400;
 }
 
 .experience-company-link {
@@ -493,21 +512,19 @@ section + section {
 
 .experience-meta {
     display: inline-flex;
-    margin: 10px 0 0;
+    margin: 0;
     align-items: center;
     gap: 5px;
 }
 
 .experience-period {
-    margin: 2px 0 0;
-    text-align: right;
+    margin: 4px 0 0;
 }
 
 .experience-highlights {
     display: grid;
-    margin: 26px 0 0;
-    padding: 24px 0 0;
-    border-top: 1px solid var(--border);
+    margin: 16px 0 0;
+    padding: 0;
     gap: 12px;
     list-style: none;
 }
@@ -534,7 +551,6 @@ section + section {
 .experience-notes {
     display: grid;
     margin-top: 24px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
 }
 
@@ -1102,8 +1118,7 @@ section + section {
         display: block;
     }
 
-    .contact-grid,
-    .experience-notes {
+    .contact-grid {
         grid-template-columns: 1fr;
     }
 
@@ -1173,15 +1188,10 @@ section + section {
         font-size: 32px;
     }
 
-    .experience-card-header,
     .cert-meta,
     .footer-shell {
         align-items: flex-start;
         flex-direction: column;
-    }
-
-    .experience-period {
-        text-align: left;
     }
 
     .footer-links {
@@ -1197,18 +1207,8 @@ section + section {
         column-gap: 48px;
     }
 
-    .experience-card-header {
-        flex-direction: column;
-        justify-content: flex-start;
-        gap: 12px;
-    }
-
-    .experience-period {
-        text-align: left;
-    }
-
-    .experience-highlights {
-        margin: 0;
+    .experience-roles {
+        margin-top: 0;
         padding: 0 0 0 48px;
         border-top: 0;
         border-left: 1px solid var(--border);
