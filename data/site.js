@@ -1,8 +1,8 @@
 // Every fact on this site lives in data/. The career toolkit's master facts are the source:
 // its scripts/check-public-claims.py fails when a figure here is missing from them.
 export const PROFILE = {
-    name: 'Swaraj Reddy',
-    fullName: 'Swaraj Chandra Reddy Mamidi',
+    // The full legal name, as on every certificate and ID; the site shows no shorter form.
+    name: 'Swaraj Chandra Reddy Mamidi',
     role: 'Software Engineer',
     location: 'Hyderabad, India',
     stack: 'Go · TypeScript · Python · React · PostgreSQL · AWS',
@@ -16,7 +16,7 @@ export const PROFILE = {
     // The hero's short line; the contact section gives the full one.
     openTo: 'Open to full-stack, backend, and AI roles',
     availability: 'Open to full-stack, backend, platform, and AI engineering roles: remote, hybrid, or on-site.',
-    description: 'Swaraj Reddy is a full-stack software engineer, curious enough to start something new and careful enough to finish it, across backend systems, web products, and applied AI.',
+    description: 'Swaraj Chandra Reddy Mamidi is a full-stack software engineer, curious enough to start something new and careful enough to finish it, across backend systems, web products, and applied AI.',
 };
 
 export const NAV_LINKS = [
@@ -61,7 +61,7 @@ export const HERO_PHOTO = {
     srcSet: '/images/swaraj-reddy-320.webp 320w, /images/swaraj-reddy-640.webp 640w',
     width: 640,
     height: 701,
-    alt: 'Portrait of Swaraj Reddy',
+    alt: 'Portrait of Swaraj Chandra Reddy Mamidi',
 };
 
 // GoatCounter site code (the MYCODE in https://MYCODE.goatcounter.com). Null renders no counter.

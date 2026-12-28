@@ -1,4 +1,4 @@
-# Swaraj Reddy: Engineering Portfolio
+# Swaraj Chandra Reddy Mamidi: Engineering Portfolio
 
 [View the live portfolio](https://swarajreddy10.github.io/)
 

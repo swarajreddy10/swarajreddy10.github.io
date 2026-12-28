@@ -21,7 +21,7 @@ export function createSocialImage() {
                     fontFamily: 'serif',
                 }}
             >
-                <div style={{ fontSize: 78, fontStyle: 'italic' }}>{PROFILE.name}</div>
+                <div style={{ fontSize: 64, fontStyle: 'italic' }}>{PROFILE.name}</div>
                 <div style={{ marginTop: 24, color: '#6B6010', fontSize: 30, letterSpacing: '0.08em' }}>
                     {PROFILE.role.toUpperCase()}
                 </div>

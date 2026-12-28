@@ -262,7 +262,8 @@ section + section {
     margin: 0 0 0 -0.04em;
     color: var(--foreground);
     font-family: var(--font-display);
-    font-size: clamp(52px, 7.4vw, 96px);
+    /* Sized so the full name fits one line in the 720px text column. */
+    font-size: clamp(38px, 4vw, 56px);
     font-style: italic;
     font-weight: 400;
     letter-spacing: -0.035em;
@@ -1157,7 +1158,8 @@ section + section {
     }
 
     .hero-content h1 {
-        font-size: clamp(44px, 14vw, 64px);
+        font-size: clamp(34px, 10vw, 48px);
+        text-wrap: balance;
     }
 
     .section-header {

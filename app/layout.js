@@ -20,8 +20,8 @@ export const metadata = {
     title,
     description,
     alternates: { canonical: '/' },
-    authors: [{ name: PROFILE.fullName }],
-    creator: PROFILE.fullName,
+    authors: [{ name: PROFILE.name }],
+    creator: PROFILE.name,
     robots: { index: true, follow: true },
     openGraph: {
         type: 'website',

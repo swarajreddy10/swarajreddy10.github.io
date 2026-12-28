@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { NAV_LINKS } from '../data/site';
+import { NAV_LINKS, PROFILE } from '../data/site';
 
 const SECTION_IDS = ['home', ...NAV_LINKS.map(link => link.id)];
 
@@ -59,11 +59,11 @@ export default function Nav() {
                     <a
                         className={`brand-link${showBrand ? ' is-visible' : ''}`}
                         href="#home"
-                        aria-label="Swaraj Reddy, back to top"
+                        aria-label={`${PROFILE.name}, back to top`}
                         aria-hidden={!showBrand}
                         tabIndex={showBrand ? 0 : -1}
                     >
-                        Swaraj Reddy
+                        {PROFILE.name}
                     </a>
 
                     <nav className="desktop-nav" aria-label="Primary navigation">

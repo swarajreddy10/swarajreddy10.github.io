@@ -7,7 +7,7 @@ export default function Footer() {
         <footer className="site-footer">
             <div className="footer-shell">
                 <div>
-                    <p className="footer-copy">&copy; {new Date().getFullYear()} {PROFILE.fullName}.</p>
+                    <p className="footer-copy">&copy; {new Date().getFullYear()} {PROFILE.name}.</p>
                     <p className="footer-note">
                         This site counts visits with GoatCounter, which sets no cookies and collects no personal data.{' '}
                         <a href="https://www.goatcounter.com/help/gdpr" target="_blank" rel="noopener noreferrer">How GoatCounter handles data</a>
