@@ -270,12 +270,13 @@ section + section {
     line-height: 0.98;
 }
 
+/* Second in the order after the name: plain text in the accent colour, so the two lines do not compete. */
 .hero-statement {
-    margin: 20px 0 0;
-    color: var(--foreground);
-    font-family: var(--font-display);
-    font-size: clamp(26px, 2.8vw, 36px);
-    line-height: 1.25;
+    margin: 14px 0 0;
+    color: var(--accent);
+    font-size: clamp(19px, 1.6vw, 22px);
+    font-weight: 500;
+    line-height: 1.4;
 }
 
 .hero-summary {

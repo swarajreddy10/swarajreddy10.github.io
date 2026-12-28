@@ -60,7 +60,7 @@ export const HERO_PHOTO = {
     src: '/images/swaraj-reddy-640.webp',
     srcSet: '/images/swaraj-reddy-320.webp 320w, /images/swaraj-reddy-640.webp 640w',
     width: 640,
-    height: 701,
+    height: 626,
     alt: 'Portrait of Swaraj Chandra Reddy Mamidi',
 };
 
