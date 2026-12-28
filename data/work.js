@@ -19,7 +19,7 @@ export const workData = [
         ],
         details: [
             'Revalidated every board with its stored ETag, so 83% to 88% of board reads, depending on the job-board family, came back 304 Not Modified over 2 weeks of QA runs.',
-            'Cut reads about 40% on a job-board family that issues no ETags by reading every board that serves a job each run and reading empty ones less often, which also removed a third-party feed dependency.',
+            'Cut reads by about 40% on a job-board family that issues no ETags, by reading boards with no open jobs less often. This also removed a third-party feed dependency.',
             'Loaded postal-reference data in 2 minutes 34 seconds with PostgreSQL COPY and set-based deduplication, versus 30.2 minutes projected for batched ORM inserts.',
             'Rewrote the feed cleanup as a hash anti-join after measuring a latent 175-second generic-plan path; it ran in 162 milliseconds under the same forced plan.',
             'Shipped React features with their Fastify APIs: "Did you mean" search that never auto-applies, draft-then-apply filters, and onboarding gated on the answers a match needs.',
@@ -31,7 +31,7 @@ export const workData = [
         tagline: 'Turns Lab Reports into Structured Data',
         description: 'Backend / Healthcare AI',
         tech: ['Go', 'Step Functions', 'Gemini', 'Vertex AI', 'Azure OpenAI', 'Amazon Bedrock', 'PostgreSQL', 'Terraform'],
-        impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds healthcare platform. They turn uploaded lab reports into structured data and send uncertain results to a person for review. Both ran in a development environment.',
+        impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds healthcare platform. They turned uploaded lab reports into structured data and sent uncertain results to a person for review. Both ran in a development environment.',
         metrics: ['62 s Scanned File to Result', '10.6 s p50 Extraction', '0.2 s Service Handoff'],
         highlights: [
             'Built Gemini API, Vertex AI, Azure OpenAI, and Amazon Bedrock adapters behind one provider-neutral extraction gate that checked structure, schema, and a confidence bar before accepting a document.',
@@ -39,7 +39,7 @@ export const workData = [
         ],
         details: [
             'Before the first Go commit, compared LLM providers on the same documents, replaced an OCR-then-LLM design with a single extraction call, and chose the AWS event, workflow, and runtime design against official documentation.',
-            'Direct-to-S3 uploads, malware-scanned in quarantine and promoted only when clean.',
+            'Every upload was scanned for malware before any service processed it.',
             'Orchestrated extraction as a Step Functions workflow over page chunks. A multipage lab report went from a scanned file to a structured result in 62 seconds, with a 0.2-second handoff between services. The extraction workflow\'s median was 10.6 seconds over 9 development runs.',
             'Kept both services independently deployable through versioned events, idempotent requests, an event outbox in the extraction service, SQS dead-letter queues, and stale-job reconcilers.',
         ],
