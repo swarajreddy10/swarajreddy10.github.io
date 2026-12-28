@@ -2,7 +2,7 @@
 // its scripts/check-public-claims.py fails when a figure here is missing from them.
 export const PROFILE = {
     name: 'Swaraj Reddy',
-    fullName: 'Swaraj Chandra Reddy M',
+    fullName: 'Swaraj Chandra Reddy Mamidi',
     role: 'Software Engineer',
     location: 'Hyderabad, India',
     stack: 'Go · TypeScript · Python · React · PostgreSQL · AWS',
