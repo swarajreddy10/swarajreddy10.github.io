@@ -54,10 +54,11 @@ export const SOCIAL_LINKS = [
 
 export const RESUME_PATH = '/Swarajreddy_Software_Engineer.pdf';
 
-// Built by warehouse/portfolio/hero-photo/make_hero_photo.py from the original studio portrait.
+// Built by warehouse/portfolio/hero-photo/make_hero_photo.py (--as-is) from MSCR.jpg, the candidate's chosen
+// photo. It is 439px wide, so no size above 640 is offered: a larger one would only be enlarged.
 export const HERO_PHOTO = {
     src: '/images/swaraj-reddy-640.webp',
-    srcSet: '/images/swaraj-reddy-320.webp 320w, /images/swaraj-reddy-640.webp 640w, /images/swaraj-reddy-960.webp 960w',
+    srcSet: '/images/swaraj-reddy-320.webp 320w, /images/swaraj-reddy-640.webp 640w',
     width: 640,
     height: 701,
     alt: 'Portrait of Swaraj Reddy',
