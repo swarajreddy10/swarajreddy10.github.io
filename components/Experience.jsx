@@ -1,5 +1,5 @@
-import { GraduationCap, MapPin } from 'lucide-react';
-import { EDUCATION, EXPERIENCE } from '../data/experience';
+import { MapPin } from 'lucide-react';
+import { EXPERIENCE } from '../data/experience';
 
 export default function Experience() {
     const { intro, companies } = EXPERIENCE;
@@ -7,7 +7,7 @@ export default function Experience() {
         <section id="experience" className="content-section" aria-labelledby="experience-title">
             <div className="section-shell">
                 <header className="section-header">
-                    <h2 id="experience-title">Professional experience.</h2>
+                    <h2 id="experience-title">Work experience.</h2>
                     <p>{intro}</p>
                 </header>
 
@@ -46,13 +46,6 @@ export default function Experience() {
                             </div>
                         </article>
                     ))}
-                </div>
-
-                <div className="experience-notes">
-                    <div className="experience-note">
-                        <GraduationCap size={18} aria-hidden="true" />
-                        <span><strong>Education:</strong> {EDUCATION}</span>
-                    </div>
                 </div>
             </div>
         </section>

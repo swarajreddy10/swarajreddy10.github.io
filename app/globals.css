@@ -24,6 +24,9 @@
 }
 
 html {
+    /* Keeps a focused item or a jumped-to section clear of the fixed 65px header
+       (WCAG 2.2 SC 2.4.11, technique C43). */
+    scroll-padding-top: 80px;
     scroll-behavior: smooth;
     background: var(--base);
     color: var(--foreground);
@@ -210,10 +213,6 @@ textarea:focus-visible {
 
 main {
     display: block;
-}
-
-section {
-    scroll-margin-top: 72px;
 }
 
 section + section {
@@ -507,7 +506,7 @@ section + section {
 .experience-meta,
 .experience-period {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .experience-meta {
@@ -548,35 +547,13 @@ section + section {
     content: '';
 }
 
-.experience-notes {
-    display: grid;
-    margin-top: 24px;
-    gap: 12px;
-}
-
-.experience-note {
-    display: flex;
-    padding: 16px 0;
-    align-items: flex-start;
-    gap: 10px;
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-.experience-note svg {
-    flex: none;
-}
-
 .project-grid {
     display: grid;
     margin-top: 18px;
+    /* Each card keeps its own height, so a shorter card has no blank band inside it. */
+    align-items: start;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
-}
-
-.project-grid .tech-list {
-    margin-top: auto;
 }
 
 .project-featured {
@@ -601,7 +578,7 @@ section + section {
 .project-section-label {
     margin: 0;
     color: var(--accent);
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -639,7 +616,7 @@ section + section {
 
 .stat-label {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.45;
 }
 
@@ -653,7 +630,7 @@ section + section {
     align-items: center;
     gap: 6px;
     color: var(--accent);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
     cursor: pointer;
     list-style: none;
@@ -696,7 +673,7 @@ section + section {
 .project-category {
     margin: 0;
     color: var(--accent);
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -714,7 +691,7 @@ section + section {
 .project-tagline {
     margin: 7px 0 0;
     color: var(--accent);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .project-impact {
@@ -739,7 +716,7 @@ section + section {
 .metric-pill,
 .tech-pill {
     border-radius: 999px;
-    font-size: 11px;
+    font-size: 13px;
 }
 
 .metric-pill {
@@ -800,7 +777,7 @@ section + section {
     border: 1px solid var(--border-strong);
     border-radius: 999px;
     color: var(--foreground);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
     text-decoration: none;
 }
@@ -812,19 +789,19 @@ section + section {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 64px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 48px;
 }
 
 .skill-group {
-    padding: 24px 0;
+    padding: 18px 0;
     border-top: 1px solid var(--border-strong);
 }
 
 .skill-group h3 {
-    margin: 0 0 14px;
+    margin: 0 0 10px;
     font-family: var(--font-display);
-    font-size: 28px;
+    font-size: 22px;
     font-style: italic;
     font-weight: 400;
 }
@@ -843,7 +820,7 @@ section + section {
     align-items: center;
     gap: 8px;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .skill-list li::before {
@@ -858,6 +835,24 @@ section + section {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
+}
+
+/* The degree takes the whole first row, above the certifications. It is not a link, so it does not lift on hover. */
+.cert-card-degree {
+    min-height: 0;
+    grid-column: 1 / -1;
+}
+
+.cert-card-degree:hover {
+    transform: none;
+    box-shadow: 0 8px 28px var(--shadow);
+}
+
+.cert-grade {
+    margin: 10px 0 0;
+    color: var(--foreground);
+    font-size: 15px;
+    font-weight: 600;
 }
 
 .cert-card {
@@ -879,7 +874,7 @@ section + section {
 
 .cert-category {
     color: var(--accent);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -909,7 +904,7 @@ section + section {
     gap: 12px;
     border-top: 1px solid var(--border);
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .contact-grid {
@@ -960,7 +955,7 @@ section + section {
 
 .contact-link-label {
     color: var(--accent);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 }
 
@@ -991,7 +986,7 @@ section + section {
     display: inline-block;
     margin-bottom: 8px;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 }
 
@@ -1079,7 +1074,7 @@ section + section {
     max-width: 560px;
     margin: 6px 0 0;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.5;
 }
 
@@ -1108,7 +1103,8 @@ section + section {
     color: var(--accent);
 }
 
-@media (max-width: 800px) {
+/* Below 960px the full name and six links no longer fit on one row with a gap, so the menu button takes over. */
+@media (max-width: 960px) {
     .desktop-nav {
         display: none;
     }
@@ -1117,7 +1113,9 @@ section + section {
     .mobile-nav {
         display: block;
     }
+}
 
+@media (max-width: 800px) {
     .contact-grid {
         grid-template-columns: 1fr;
     }

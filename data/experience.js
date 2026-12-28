@@ -37,5 +37,3 @@ export const EXPERIENCE = {
         },
     ],
 };
-
-export const EDUCATION = 'B.Tech in Computer Science, GITAM University, 2025. CGPA 8.2/10.';

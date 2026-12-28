@@ -34,7 +34,8 @@ export default function Contact() {
         <section id="contact" className="content-section" aria-labelledby="contact-title">
             <div className="section-shell">
                 <header className="section-header contact-heading">
-                    <h2 id="contact-title">Got a role, project, or idea? Let&apos;s talk.</h2>
+                    <h2 id="contact-title">Contact.</h2>
+                    <p>Got a role, project, or idea? Let&apos;s talk.</p>
                 </header>
 
                 <div className="contact-grid">

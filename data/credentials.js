@@ -1,4 +1,11 @@
-// Skills and certifications, as the career toolkit's master profile lists them.
+// Skills, education, and certifications, as the career toolkit's master profile lists them.
+export const EDUCATION = {
+    degree: 'B.Tech in Computer Science',
+    school: 'GITAM University',
+    dates: 'Aug 2021 to Jun 2025',
+    grade: 'CGPA 8.2/10',
+};
+
 export const SKILL_GROUPS = [
     { name: 'Programming Languages', skills: ['Go (Golang)', 'TypeScript', 'Python', 'SQL'] },
     { name: 'Backend', skills: ['Microservices', 'REST APIs', 'Event-Driven Architecture', 'Node.js'] },

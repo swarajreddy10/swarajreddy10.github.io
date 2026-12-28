@@ -5,7 +5,7 @@ export default function Skills() {
         <section id="skills" className="content-section" aria-labelledby="skills-title">
             <div className="section-shell">
                 <header className="section-header">
-                    <h2 id="skills-title">Tech stack.</h2>
+                    <h2 id="skills-title">Skills.</h2>
                 </header>
 
                 <div className="skills-grid">

@@ -107,7 +107,7 @@ export default function Projects() {
         <section id="projects" className="content-section" aria-labelledby="projects-title">
             <div className="section-shell">
                 <header className="section-header">
-                    <h2 id="projects-title">Engineering case studies.</h2>
+                    <h2 id="projects-title">Projects.</h2>
                 </header>
 
                 {featured.map(project => <FeaturedProject key={project.title} project={project} />)}
