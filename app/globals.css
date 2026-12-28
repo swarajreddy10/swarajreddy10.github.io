@@ -896,26 +896,6 @@ section + section {
     font-size: 12px;
 }
 
-.contact-status {
-    display: inline-flex;
-    margin: 0 0 18px;
-    align-items: center;
-    gap: 8px;
-    color: var(--signal);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-.contact-status::before {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--signal);
-    content: '';
-}
-
 .contact-grid {
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);

@@ -6,7 +6,7 @@ export const workData = [
         tagline: 'Job Search That Matches People to Openings',
         description: 'Backend / Full Stack / Data',
         tech: ['Go', 'PostgreSQL', 'AWS', 'React', 'TypeScript', 'pgvector', 'Terraform'],
-        impact: 'Started and own the two Go microservices of a three-stage job-data pipeline (discovery, processing, search), each with its own database and versioned contracts, and contributed core search, matching, and React features to the job-search service.',
+        impact: 'Started and own 2 of the 3 microservices in SpotMyJob\'s job-data pipeline, each with its own database. Contributed search, matching, and React features to the third, the job-search service.',
         stats: [
             { value: '64%', label: 'higher throughput, no new infrastructure' },
             { value: '66%', label: 'smaller vector search index, 98.2% recall kept' },
@@ -31,7 +31,7 @@ export const workData = [
         tagline: 'Turns Lab Reports into Structured Data, for a Healthcare Client',
         description: 'Backend / Healthcare AI',
         tech: ['Go', 'Step Functions', 'Gemini', 'Vertex AI', 'Azure OpenAI', 'Amazon Bedrock', 'PostgreSQL', 'Terraform'],
-        impact: 'April to June 2026: for a client\'s healthcare platform, built the document-ingestion service and a clinical document intelligence service, which scanned and validated healthcare files, extracted structured fields with recorded model provenance, and flagged uncertain documents for human review, validated in a development environment.',
+        impact: 'From April to June 2026, built 2 Go microservices for a client\'s healthcare platform. They turn uploaded lab reports into structured data and send uncertain results to a person for review. Both ran in a development environment.',
         metrics: ['62s Clean File to Result', '10.6s p50 Extraction', '0.2s Service Handoff'],
         highlights: [
             'Built Gemini API, Vertex AI, Azure OpenAI, and Amazon Bedrock adapters behind one provider-neutral extraction gate that checked structure, schema, and a confidence bar before accepting a document.',
@@ -51,7 +51,7 @@ export const workData = [
         link: 'https://resumecanvas.vercel.app/',
         github: 'https://github.com/swarajreddy10/Resume_Canvas',
         tech: ['Next.js 16', 'TypeScript', 'MongoDB', 'Groq AI', 'Puppeteer'],
-        impact: 'Built a full-stack AI resume builder on my own: Next.js 16 and TypeScript on MongoDB, Auth.js with Google OAuth and JWT sessions, 28 API route handlers, and GPT-OSS 120B on Groq for resume review, ATS optimization, keyword analysis, cover letters, and bullet writing.',
+        impact: 'Built a full-stack AI resume builder on my own. It writes, reviews, and tailors resumes and cover letters. Its code drops any AI-written bullet that adds a figure the user did not give.',
         metrics: ['25 of 50,000 Docs Read', '95% Lower List Latency', '450+ Automated Tests'],
         highlights: [
             'Indexed the dashboard\'s resume list on owner and last update: on 50,000 synthetic resumes it reads only the user\'s 25, with 95% lower latency than a full scan, so the list cache that served stale data after edits was removed.',
