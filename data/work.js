@@ -6,19 +6,19 @@ export const workData = [
         tagline: 'Job Search That Matches People to Openings',
         description: 'Backend / Full-Stack / Data',
         tech: ['Go', 'PostgreSQL', 'AWS', 'React', 'TypeScript', 'pgvector', 'Terraform'],
-        impact: 'Started and own the 2 Go microservices that find and process SpotMyJob\'s jobs. Also build search, matching, and React features in its job-search service.',
+        impact: 'Started and own end to end the 2 greenfield Go microservices that find and process SpotMyJob\'s jobs. Also build search, matching, and React features in its job-search service.',
         stats: [
             { value: '64%', label: 'more jobs processed in the same time, no new infrastructure' },
             { value: '66%', label: 'smaller semantic search index, search quality held' },
             { value: '88%', label: 'fewer API requests to collect a job board\'s jobs' },
         ],
         highlights: [
-            'Increased job-processing throughput by 64% on the same infrastructure. CloudWatch showed a slow stage waiting on the database, not CPU, so raised its worker concurrency to what the database could handle.',
-            'Made the semantic search index 66% smaller by storing it at half precision. It now fits in the database\'s memory cache instead of being about 2.5 times its size. Search quality held at 98.2% recall, against 98.3% before.',
-            'Cut the API requests needed to collect a job board\'s jobs by 88%. The vendor documents some fields only per job, but its list request already returned them. After a field-by-field check, dropped the per-job calls and kept them as an automatic fallback.',
+            'Increased job-processing throughput by 64% with no new infrastructure. CloudWatch showed the work waiting on the database, not CPU. Sized Go worker concurrency to measured database capacity, with a test that keeps the connection pool large enough.',
+            'Shrank the HNSW semantic search index by 66% so it fits in database memory. It was about 2.5 times the cache, so ingestion waited on disk reads. Storing vectors at half precision fixed that, with search quality held (recall 98.2% versus 98.3%).',
+            'Cut a job-board integration\'s API requests by 88% by testing its vendor\'s documentation instead of trusting it. A field-by-field check showed the list request already returned the fields documented only per job, so per-job calls became an automatic fallback.',
         ],
         details: [
-            'Ranked every eligible job with one SQL match score instead of a shortlist. Median time fell from 728 to 68 milliseconds in a QA-data benchmark.',
+            'Made every eligible job reachable in matching: one SQL match score replaced a capped pool fused from several searches, paged so each job appears once. Median latency fell from 728 to 68 milliseconds in a QA-data benchmark.',
             'Dropped the full-precision HNSW index that every write still maintained, once the half-precision index replaced it.',
             'Over 2 weeks of QA runs, 83% to 88% of job-board reads came back unchanged, because every read sends the board\'s stored ETag.',
             'Cut reads by about 40% on a job-board family that issues no ETags, by reading boards with no open jobs less often. This also removed a third-party feed dependency.',
@@ -36,8 +36,8 @@ export const workData = [
         impact: 'From Apr to Jun 2026, built 2 Go microservices for a DexaMinds healthcare platform. They turned uploaded lab reports into structured data and sent uncertain results to human-in-the-loop (HITL) review. The timings below are from development runs.',
         metrics: ['62 s Scanned File to Result', '10.6 s Median AI Extraction', '0.2 s Handoff Between Services'],
         highlights: [
-            'Made the AI provider swappable across Gemini API, Vertex AI, Azure OpenAI, and Amazon Bedrock. One shared check of structure, schema, and confidence decided whether a document was accepted.',
-            'Fixed a silent failure between the 2 services, traced to a queue encryption mismatch. Proved the fix by replaying the failed handoff and uploading a fresh test file.',
+            'Kept the LLM provider swappable across Gemini API, Vertex AI, Azure OpenAI, and Amazon Bedrock. One shared check of structure, schema, and confidence decided whether a result was accepted or sent to HITL review.',
+            'Found and fixed a silent failure between the 2 services, traced to a queue encryption mismatch. Proved the fix by replaying the failed handoff and uploading a fresh test file.',
         ],
         details: [
             'Before the first Go commit, compared LLM providers on the same documents and replaced an OCR-then-LLM design with a single extraction call. Chose the AWS event, workflow, and runtime design against official documentation.',
@@ -54,9 +54,9 @@ export const workData = [
         github: 'https://github.com/swarajreddy10/Resume_Canvas',
         tech: ['Next.js 16', 'TypeScript', 'MongoDB', 'Groq', 'Puppeteer'],
         impact: 'Built a full-stack AI resume builder on my own. It writes, reviews, and tailors resumes and cover letters. Its code drops any AI-written bullet that adds a figure the user did not give.',
-        metrics: ['100% to 0% AI Bullets with Invented Figures', '95% Lower Resume-List Latency', '450+ Automated Tests'],
+        metrics: ['5 AI Features', '95% Lower Resume-List Latency', '450+ Automated Tests'],
         highlights: [
-            'Cut the resume list\'s latency by 95% with a database index on owner and last update. In a 50,000-resume benchmark, the list read only the user\'s 25 resumes instead of scanning them all. The list cache was then removed, ending stale lists after edits.',
+            'Cut resume-list latency by 95% in a 50,000-resume benchmark with a database index on owner and last update. Each list reads only the user\'s resumes, which also retired a cache that showed stale lists after edits.',
             'Fixed builds that failed on and off, traced to a Next.js font-loader bug. Reproduced it on demand with mocked font responses, then upgraded to the release that fixes it.',
             'Restored the AI features after Groq retired their model: moved them to GPT-OSS 120B, with failures shown as errors instead of canned answers. Chose JSON mode after strict schemas failed 2 of 24 live calls.',
         ],
